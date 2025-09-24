@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  background: url('photo_2025-09-24_21-32-41.jpg') no-repeat center center/cover;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.logo {
+  width: 50px;
+}
+
+.m-logo {
+  width: 120px;
+}
+
+nav a {
+  margin: 0 20px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+}
+
+.hero .content {
+  max-width: 500px;
+}
+
+.hero h1 {
+  font-size: 60px;
+  margin: 0 0 20px;
+}
+
+.hero p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.buttons button {
+  padding: 12px 30px;
+  border-radius: 8px;
+  border: none;
+  margin-right: 15px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.order {
+  background: #fff;
+  color: #000;
+}
+
+.features {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+}
+
+.order:hover {
+  background: #f33;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.features:hover {
+  background: #fff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+
+
+.specs {
+  display: flex;
+  justify-content: center;
+  margin: 50px 0;
+  font-size: 14px;
+  text-align: center;
+}
+
+.specs div {
+  margin: 0 50px;
+}
+
+.specs span {
+  font-size: 24px;
+  font-weight: bold;
+  color: #f33;
+}
+
+.models {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 60px;
+}
+
+.models button {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 8px;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.models button:hover {
+  background: #fff;
+  color: #000;
+  transform: scale(1.05);
+}
